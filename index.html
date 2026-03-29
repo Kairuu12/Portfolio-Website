@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Portfolio — Your Name</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,wght@0,300;0,400;0,600;1,300&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ── CUSTOM CURSOR ── -->
+  <div id="cursor"></div>
+
+  <!-- ── NAV ── -->
+  <nav>
+    <a class="nav-logo" href="#hero">DEV<span>.</span></a>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="nav-cta" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Hire Me</button>
+  </nav>
+
+  <!-- ── HERO ── -->
+  <section id="hero">
+    <div class="hero-bg-text">WORK</div>
+
+    <div class="hero-left">
+      <p class="hero-tag">Available for work</p>
+      <h1 class="hero-name">
+        Kyle<br>
+        <span class="line2">De Los Santos.</span>
+      </h1>
+      <p class="hero-desc">
+        <strong>Full-Stack Developer & Designer</strong> crafting bold digital experiences that push beyond the expected.
+      </p>
+      <div class="hero-btns">
+        <a href="#projects" class="btn-primary">View Projects</a>
+        <a href="#contact" class="btn-ghost">Get In Touch</a>
+      </div>
+    </div>
+
+    <div class="hero-right">
+
+      <!-- ── GLITCH PROFILE PICTURE ── -->
+      <div class="profile-glitch-wrap">
+        <div class="profile-frame">
+          <div class="glitch-container" id="glitchImg">
+            <img src="Kyle.jpg" alt="Kyle De Los Santos" class="profile-photo" />
+            <img src="Kyle.jpg" alt="" class="profile-photo glitch-clone glitch-r" aria-hidden="true" />
+            <img src="Kyle.jpg" alt="" class="profile-photo glitch-clone glitch-g" aria-hidden="true" />
+            <div class="glitch-scanlines"></div>
+            <div class="glitch-noise"></div>
+          </div>
+          <div class="profile-corner tl"></div>
+          <div class="profile-corner tr"></div>
+          <div class="profile-corner bl"></div>
+          <div class="profile-corner br"></div>
+          <div class="profile-accent-bar top"></div>
+          <div class="profile-accent-bar bottom"></div>
+        </div>
+        <div class="profile-badge">
+          <span class="badge-dot"></span>KYLE.DEV / ONLINE
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <div class="stat">
+          <div class="stat-num">3<span>+</span></div>
+          <div class="stat-label">Projects Completed</div>
+        </div>
+        <div class="hero-card-divider"></div>
+        <div class="stat">
+          <div class="stat-num">3<span>yrs</span></div>
+          <div class="stat-label">Experience</div>
+        </div>
+        <div class="hero-card-divider"></div>
+        <div class="avail">
+          <div class="avail-dot"></div>
+          Open to Opportunities
+        </div>
+      </div>
+    </div>
+
+    <div class="scroll-line">
+      <span class="scroll-text">Scroll</span>
+      <div class="scroll-bar"></div>
+    </div>
+  </section>
+
+  <!-- ── ABOUT ── -->
+  <section id="about">
+    <div class="section-label">Who I Am</div>
+    <div class="section-title">ABOUT <em>ME.</em></div>
+    <div class="about-grid reveal">
+      <div class="about-text">
+        <p>I'm a <strong>passionate developer</strong> who loves building things that live on the internet. From pixel-perfect UIs to rock-solid backends, I care about every layer of the stack.</p>
+        <p>When I'm not coding, you'll find me exploring new design trends, contributing to open source, or leveling up on the latest tech. I believe <strong>great software</strong> is equal parts engineering and craft.</p>
+        <p>Based in the Philippines, I work with clients <strong>worldwide</strong> to bring ambitious digital ideas to life.</p>
+      </div>
+      <div class="about-right">
+        <div class="detail-row">
+          <span class="detail-key">Name</span>
+          <span class="detail-val">Kyle De Los Santos</span>
+        </div>
+        <div class="detail-row">
+          <span class="detail-key">Location</span>
+          <span class="detail-val">Philippines 🇵🇭</span>
+        </div>
+        <div class="detail-row">
+          <span class="detail-key">Role</span>
+          <span class="detail-val">Full-Stack Developer</span>
+        </div>
+        <div class="detail-row">
+          <span class="detail-key">Education</span>
+          <span class="detail-val">BS Information Technology</span>
+        </div>
+        <div class="detail-row">
+          <span class="detail-key">Status</span>
+          <span class="detail-val" style="color:#4caf50">Available ✓</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── PROJECTS ── -->
+  <section id="projects">
+    <div class="section-label">My Work</div>
+    <div class="section-title">FEATURED <em>PROJECTS.</em></div>
+    <div class="projects-grid">
+      <div class="project-card reveal">
+        <div class="project-num">01</div>
+        <span class="project-tag">Web App</span>
+        <h3 class="project-title">Pet Adoption System</h3>
+        <p class="project-desc">A full-stack web application with real-time features, built with React and Node.js. Handles thousands of concurrent users.</p>
+        <a href="https://petadoptionsystemproject.netlify.app/" class="project-link">View Project</a>
+      </div>
+      <div class="project-card reveal" style="transition-delay:.1s">
+        <div class="project-num">02</div>
+        <span class="project-tag">Study Website</span>
+        <h3 class="project-title">FlashLearn</h3>
+        <p class="project-desc">A simple website with the purpose of helping students such as me, for reviewing or memorizing weak points on certain topics.</p>
+        <a href="https://kairuu12.github.io/FlashLearn/" class="project-link">View Project</a>
+      </div>
+      <div class="project-card reveal" style="transition-delay:.2s">
+        <div class="project-num">03</div>
+        <span class="project-tag">Mobile</span>
+        <h3 class="project-title">PROJECT THREE</h3>
+        <p class="project-desc">Cross-platform mobile app built with React Native. Features offline mode, push notifications, and biometric auth.</p>
+        <a href="#" class="project-link">View Project</a>
+      </div>
+      <div class="project-card reveal" style="transition-delay:.3s">
+        <div class="project-num">04</div>
+        <span class="project-tag">API / Backend</span>
+        <h3 class="project-title">PROJECT FOUR</h3>
+        <p class="project-desc">RESTful API service with GraphQL support. Built for scale with Redis caching and PostgreSQL at its core.</p>
+        <a href="#" class="project-link">View Project</a>
+      </div>
+      <div class="project-card reveal" style="transition-delay:.4s">
+        <div class="project-num">05</div>
+        <span class="project-tag">UI / Design</span>
+        <h3 class="project-title">PROJECT FIVE</h3>
+        <p class="project-desc">A design system and component library built from the ground up with accessibility and dark mode at its core.</p>
+        <a href="#" class="project-link">View Project</a>
+      </div>
+      <div class="project-card reveal" style="transition-delay:.5s">
+        <div class="project-num">06</div>
+        <span class="project-tag">Automation</span>
+        <h3 class="project-title">PROJECT SIX</h3>
+        <p class="project-desc">Data pipeline and automation tool that processes and transforms datasets, saving 40+ hours of manual work per week.</p>
+        <a href="#" class="project-link">View Project</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── SKILLS ── -->
+  <section id="skills">
+    <div class="section-label">What I Do</div>
+    <div class="section-title">MY <em>SKILLS.</em></div>
+    <div class="skills-layout reveal">
+      <div>
+        <p class="skills-intro">A versatile toolkit built over years of hands-on projects — from crafting pixel-perfect interfaces to architecting backend systems.</p>
+      </div>
+      <div class="skills-groups">
+        <div>
+          <div class="skill-group-title">Frontend</div>
+          <div class="skill-bars">
+            <div class="skill-row"><span class="skill-name">HTML / CSS</span><div class="skill-track"><div class="skill-fill" data-width="95"></div></div><span class="skill-pct">95%</span></div>
+            <div class="skill-row"><span class="skill-name">JavaScript</span><div class="skill-track"><div class="skill-fill" data-width="90"></div></div><span class="skill-pct">90%</span></div>
+            <div class="skill-row"><span class="skill-name">React</span><div class="skill-track"><div class="skill-fill" data-width="85"></div></div><span class="skill-pct">85%</span></div>
+          </div>
+        </div>
+        <div>
+          <div class="skill-group-title">Backend</div>
+          <div class="skill-bars">
+            <div class="skill-row"><span class="skill-name">Node.js</span><div class="skill-track"><div class="skill-fill" data-width="80"></div></div><span class="skill-pct">80%</span></div>
+            <div class="skill-row"><span class="skill-name">Python</span><div class="skill-track"><div class="skill-fill" data-width="75"></div></div><span class="skill-pct">75%</span></div>
+            <div class="skill-row"><span class="skill-name">SQL / NoSQL</span><div class="skill-track"><div class="skill-fill" data-width="78"></div></div><span class="skill-pct">78%</span></div>
+          </div>
+        </div>
+        <div>
+          <div class="skill-group-title">Tools & Other</div>
+          <div class="skill-bars">
+            <div class="skill-row"><span class="skill-name">Git / GitHub</span><div class="skill-track"><div class="skill-fill" data-width="92"></div></div><span class="skill-pct">92%</span></div>
+            <div class="skill-row"><span class="skill-name">Figma</span><div class="skill-track"><div class="skill-fill" data-width="70"></div></div><span class="skill-pct">70%</span></div>
+            <div class="skill-row"><span class="skill-name">Docker</span><div class="skill-track"><div class="skill-fill" data-width="65"></div></div><span class="skill-pct">65%</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── CONTACT ── -->
+  <section id="contact">
+    <div class="section-label">Let's Talk</div>
+    <div class="section-title">GET IN <em>TOUCH.</em></div>
+    <div class="contact-grid reveal">
+      <div>
+        <p class="contact-sub">Have a project in mind or just want to say hi? My inbox is always open. Let's build something great together.</p>
+        <div class="contact-links">
+          <a href="/cdn-cgi/l/email-protection#751110191a0606141b011a061e0c19104042351218141c195b161a18" class="contact-link"><span>Email →</span> <span class="__cf_email__" data-cfemail="6105040d0e1212000f150e120a180d04545621060c00080d4f020e0c">[email&#160;protected]</span></a>
+          <a href="https://github.com" target="_blank" class="contact-link"><span>GitHub →</span> github.com/Kairuu12</a>
+          <a href="https://linkedin.com" target="_blank" class="contact-link"><span>LinkedIn →</span> linkedin.com/in/kyledelossantos</a>
+        </div>
+      </div>
+      <div class="contact-form">
+        <div class="form-group">
+          <label class="form-label">Your Name</label>
+          <input type="text" class="form-input" placeholder="John Doe" />
+        </div>
+        <div class="form-group">  
+          <label class="form-label">Email Address</label>
+          <input type="email" class="form-input" placeholder="john@example.com" />
+        </div>
+        <div class="form-group">
+          <label class="form-label">Message</label>
+          <textarea class="form-textarea" placeholder="Tell me about your project..."></textarea>
+        </div>
+        <button class="btn-send">Send Message →</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ── -->
+  <footer>
+    <span class="footer-copy">© 2026 Kyle De Los Santos — All rights reserved.</span>
+    <div class="footer-links">
+      <a href="#hero" class="footer-link">Back to Top</a>
+      <a href="https://github.com" target="_blank" class="footer-link">GitHub</a>
+      <a href="https://linkedin.com" target="_blank" class="footer-link">LinkedIn</a>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
